@@ -12,7 +12,7 @@
 #                              perl FLAGS -e SCRIPT, both reading INPUT on stdin.
 # assert WANT FLAGS SCRIPT INPUT — yup-perl must produce WANT exactly (used for
 #                              behavior with no direct flag-for-flag reference).
-set -eu
+set -o errexit -o nounset
 
 fails=0
 
